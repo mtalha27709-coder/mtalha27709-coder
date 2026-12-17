@@ -80,8 +80,8 @@ I'm working toward my first full-time role as a **SOC Analyst / Detection Engine
 ---
  
 ## 🤝 Let's Connect
- 
-📧 mtalha27709@gmail.com
+
+
 💼 [LinkedIn](https://www.linkedin.com/in/muhammad-talha-8617053b0/)
  
 ---
